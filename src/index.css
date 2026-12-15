@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* AWRISE logo colours */
+  --color-navy: #0e2340;
+  --color-navy-2: #17335c;
+  --color-globe: #1f6fb2;
+  --color-ochre: #d08a35;
+  --color-sand: #fbf6ee;
+  /* supporting */
+  --color-line: #e9dfcf;
+  --color-ink: #0e2340;
+  --color-mute: #5d6b80;
+  --color-ok: #2e7d4f;
+  --color-bad: #b5432f;
+}
+
+body { background: var(--color-sand); color: var(--color-navy); font-family: var(--font-sans); }
+:focus-visible { outline: 2px solid var(--color-globe); outline-offset: 2px; }
+.hatch { background-image: repeating-linear-gradient(45deg, #b5432f 0 4px, #e8a99d 4px 8px); }
